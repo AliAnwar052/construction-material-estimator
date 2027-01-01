@@ -1,0 +1,45 @@
+{
+  "orders": [
+    {
+      "id": 1,
+      "buyer": "buyer",
+      "seller": "seller",
+      "shop": "seller",
+      "material": "cement1",
+      "quantity": 2,
+      "total": 200.0,
+      "status": "Accepted",
+      "project": "1",
+      "time": "2027-01-01 14:35:33"
+    }
+  ],
+  "reviews": [],
+  "favourites": [],
+  "messages": [
+    {
+      "sender": "seller",
+      "to": "buyer",
+      "text": "hii",
+      "time": "2027-01-01 14:34:29"
+    }
+  ],
+  "complaints": [],
+  "notes": [
+    {
+      "user": "buyer",
+      "text": "New message from seller",
+      "time": "2027-01-01 14:34:29"
+    },
+    {
+      "user": "seller",
+      "text": "New order #1 from buyer: cement1",
+      "time": "2027-01-01 14:35:33"
+    },
+    {
+      "user": "buyer",
+      "text": "Order #1 is now Accepted",
+      "time": "2027-01-01 14:36:41"
+    }
+  ],
+  "verified": []
+}

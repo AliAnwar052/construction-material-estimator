@@ -1,0 +1,4 @@
+username,full_name,salt,password_hash,created,role,shop_name,phone
+admin,Administrator,710c27aa56799fb0765e33e6eb9269a7,d2a5640bf0323938dbddea40ed2b5afcaff9a7a60ebd23c0a041e4cd76e8034d,2027-01-01 08:52:11,admin,,
+buyer,buyer,32eb1b8ed3de938543557287a6cc7e5e,4829c510a377f4c03bede8df93b96536a99c4624b9cb1def7a63ec4bd93a3e31,2027-01-01 14:32:19,buyer,,
+seller,seller,cd6bffba5b72f5be9c0c9b9d43c4d8e8,256732c5a33b124c752729ef749385aecded558b12a3e0b4e5e9f2c93dccade9,2027-01-01 14:33:05,seller,seller,031234567890
